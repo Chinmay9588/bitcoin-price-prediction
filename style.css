@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px auto;
+    max-width: 600px;
+    padding: 10px;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #34495e;
+}
+
+form input[type="date"],
+form input[type="text"] {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+form input[type="date"]:focus,
+form input[type="text"]:focus {
+    border-color: #2980b9;
+    outline: none;
+}
+
+button {
+    margin-top: 20px;
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1c5980;
+}
+
+/* Prediction output styles */
+
+h2 {
+    color: #27ae60;
+    margin-top: 40px;
+    border-bottom: 2px solid #27ae60;
+    padding-bottom: 5px;
+}
+
+div.prediction-output {
+    background-color: #ecf9f1;
+    border: 1px solid #27ae60;
+    padding: 15px;
+    border-radius: 6px;
+    font-family: 'Courier New', Courier, monospace;
+    white-space: pre-wrap; /* preserves line breaks if any */
+    margin-top: 15px;
+    overflow-x: auto;
+}
+
+/* Optional: style the table inside prediction */
+
+div.prediction-output table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+div.prediction-output th,
+div.prediction-output td {
+    border: 1px solid #27ae60;
+    padding: 8px;
+    text-align: center;
+}
+
+div.prediction-output th {
+    background-color: #2ecc71;
+    color: white;
+}
+.result {
+     width: 80%;
+    margin: 20px auto;   /* Center table with vertical spacing */
+    border-collapse: collapse;  /* Remove double borders */
+    border: 3px solid #2980b9;  /* Thick blue border around table */
+    border-radius: 8px;  /* Rounded corners */
+    overflow: hidden;    /* Clip border-radius on table */
+}
+
+.result th,
+.result td {
+    border: 2px solid #2980b9;  /* Border for cells */
+    padding: 12px 15px;          /* Padding inside cells */
+    text-align: center;          /* Center align text */
+}
+
+.result th {
+    background-color: #3498db;   /* Header background */
+    color: white;                /* Header text color */
+    font-weight: bold;
+}
+
+.result td {
+    background-color: #ecf0f1;   /* Cell background */
+    color: #2c3e50;              /* Cell text color */
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Bitcoin Price Prediction</h1>
+    
+    <form action="/predict" method="post">
+        <label for="start">Start Date:</label>
+        <input type="date" id="start" name="start" required><br>
+
+        <label for="end">End Date:</label>
+        <input type="date" id="end" name="end" required><br>
+
+        <label for="open">Open Price:</label>
+        <input type="text" id="open" name="open" required><br>
+
+        <label for="high">High Price:</label>
+        <input type="text" id="high" name="high" required><br>
+
+        <label for="low">Low Price:</label>
+        <input type="text" id="low" name="low" required><br>
+
+        <label for="volume">Volume:</label>
+        <input type="text" id="volume" name="volume" required><br>
+
+        <label for="market_cap">Market Cap:</label>
+        <input type="text" id="market_cap" name="market_cap" required><br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+    </div>
+<div class="result">
+    {% if prediction %}
+        <h2>Prediction Result:</h2>
+        <div>{{ prediction | safe }}
+            </div>
+</div>
+    {% endif %}
+</body>
+</html>
